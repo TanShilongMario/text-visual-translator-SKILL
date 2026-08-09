@@ -1,0 +1,4 @@
+interface:
+  display_name: "Text Visual Translator"
+  short_description: "Turn social copy into cohesive visual posts"
+  default_prompt: "Use $text-visual-translator to turn this topic into a polished social text card and platform-ready captions."
